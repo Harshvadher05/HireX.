@@ -1,0 +1,1262 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* background-color: whitesmoke; */
+    font-family: sans-serif;
+}
+
+body {
+    height: 100vh;
+    width: 100vw;
+    background-color: #F2F0E6;
+}
+
+.mainWapper {
+    height: 100%;
+    width: 100%;
+    /* padding: 0 150px; */
+}
+
+/* ======================================================= */
+/* hero section */
+
+.heroContainer {
+    /* temp */
+    /* height: 100vh; */
+    padding: 20px 150px;
+}
+
+.navBar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.navBar .heading {
+    font-size: larger;
+    font-weight: bolder;
+    /* font-family: ; */
+}
+
+.navBar .menuBar {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    font-size: small;
+    /* font-family: ; */
+}
+
+.navBar .menuBar .menus {
+    display: flex;
+    gap: 5px;
+}
+
+.navBar .menuBar .menus div {
+    padding: 5px 10px;
+    font-weight: 400;
+    line-height: 16px;
+    /* size: 15px; */
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+}
+
+.navBar .menuBar .hiringBtn {
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+/* ------------------------------------------------ */
+
+.heroMain {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+}
+
+.heroMainLeft {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    padding: 70px 0;
+}
+
+.heroMainLeft .leftDiv1 {
+    font-size: medium;
+    font-weight: 500;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.heroMainLeft .leftDiv1 img {
+    height: 30px;
+    width: 30px;
+}
+
+.heroMainLeft .leftDiv2 {
+    font-size: 70px;
+    font-weight: bold;
+    margin: 15px 0;
+    white-space: nowrap;
+    font-family: "Inter", sans-serif;
+}
+
+.heroMainLeft .leftDiv3 {
+    font-size: medium;
+    font-weight: normal;
+    margin: 15px 0;
+    color: rgb(55, 54, 54);
+    white-space: nowrap;
+    font-family: "Inter", sans-serif;
+}
+
+.heroMainLeft .leftDiv4 {
+    width: fit-content;
+    margin: 15px 0;
+    border: 1px solid black;
+    box-shadow: 2px 2px 0 0 black;
+    border-radius: 3px;
+    display: flex;
+}
+
+.heroMainLeft .leftDiv4 input {
+    all: unset;
+    width: 200px;
+    padding: 10px;
+    font-size: 12px;
+    background-color: #ffffff;
+    border: 1px solid black;
+    border-radius: 3px 0 0 3px;
+    font-family: "Inter", sans-serif;
+
+}
+
+.heroMainLeft .leftDiv4 .requestBtn {
+    all: unset;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: -1%;
+    background-color: #FFBB38;
+    border: 1px solid black;
+    border-radius: 0 3px 3px 0;
+    font-family: "Inter", sans-serif;
+
+}
+
+.heroMainLeft .leftDiv5 {
+    margin: 15px 0;
+    padding: 10px;
+    position: relative;
+    width: fit-content;
+    height: auto;
+}
+
+.heroMainLeft .leftDiv5 img {
+    height: auto;
+    display: block;
+    width: 100%;
+}
+
+.heroMainLeft .leftDiv5 .leftDiv5Text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -30%);
+    background-color: transparent;
+    color: black;
+    font-size: small;
+    font-weight: 400;
+    letter-spacing: -6%;
+    white-space: nowrap;
+}
+
+/* ------------------------------------------------ */
+
+.heroMainRight {
+    position: relative;
+    padding: 20px;
+    width: 100%;
+    background: transparent;
+}
+
+.heroMainRight .rightDiv1 {
+    height: 213px;
+    width: 213px;
+    background-color: #FC7F3A;
+    border-radius: 50%;
+    position: absolute;
+    top: 25%;
+    left: 100%;
+    transform: translate(-100%, -50%);
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rightDiv1 img,
+.rightDiv2 img,
+.rightDiv3 img {
+    background: transparent;
+    height: 60px;
+    width: 60px;
+}
+
+.rightDiv1 div,
+.rightDiv2 div,
+.rightDiv3 div {
+    font-family: "Ribeye", serif;
+    background: transparent;
+    font-size: xx-large;
+}
+
+.heroMainRight .rightDiv2 {
+    height: 218px;
+    width: 218px;
+    background-color: #FFBB38;
+    border-radius: 0 50% 50% 0;
+    position: absolute;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rightDiv2 img {
+    align-self: flex-start;
+    margin: 0 0 0 20px;
+}
+
+.rightDiv2 div {
+    align-self: flex-end;
+    margin: 0 30px 20px 0;
+}
+
+.heroMainRight .rightDiv3 {
+    height: 193px;
+    width: 193px;
+    background-color: #389B48;
+    color: white;
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.rightDiv3 div {
+    align-self: flex-start;
+    margin: 0 0 0 20px;
+}
+
+.rightDiv3 img {
+    align-self: flex-end;
+    margin: 0 30px 0 0;
+}
+
+.heroMainRight .rightDiv4 {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    top: 85%;
+    left: 100%;
+    transform: translate(-100%, -50%);
+}
+
+.heroMainRight .rightDiv4 img {
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+
+/* ======================================================= */
+/* scrollable as show */
+
+.scrollContainer {
+    /* position: absolute; */
+    overflow: hidden;
+    left: 0;
+    width: 100vw;
+    background-color: black;
+    color: white;
+    z-index: 4;
+    white-space: nowrap;
+}
+
+.scrollContainer .movingWrapper {
+    background: transparent;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    width: max-content;
+    animation: scroll-left 10s linear infinite;
+}
+
+.infiniteAD {
+    background: transparent;
+    height: 60px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+@keyframes scroll-left {
+    0% {
+        transform: translateX(0%);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.movingWrapper:hover {
+    animation-play-state: paused;
+}
+
+
+.infiniteAD .adText {
+    font-size: 20px;
+    letter-spacing: 0%;
+    background: transparent;
+}
+
+.infiniteAD .admanImg {
+    height: 50px;
+    width: 50px;
+    background: transparent
+}
+
+.infiniteAD .devider {
+    height: 30px;
+    width: 3px;
+    background-color: #FC7F3A;
+}
+
+/* ======================================================= */
+/* how hirex work section */
+
+.howWorkContainer {
+    /* temp */
+    /* height: 100vh; */
+    margin: 60px 0;
+    padding: 0 150px;
+}
+
+.howWorkInfo {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0;
+}
+
+.howWorkInfo button {
+    all: unset;
+    cursor: pointer;
+    padding: 7px 15px;
+    margin: 10px 0;
+    background-color: #FC7F3A;
+    color: white;
+    border-radius: 50px;
+    font-family: "Inter", sans-serif;
+    font-size: small;
+    font-weight: 600;
+}
+
+.howWorkInfo .howHirexWork {
+    font-family: "Inter", sans-serif;
+    font-size: xx-large;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.howWorkInfo .howWorkDetails p {
+    font-family: "Inter", sans-serif;
+    font-size: medium;
+    font-weight: 500;
+    margin: 10px 0;
+    text-align: center;
+    line-height: 25px;
+    letter-spacing: -0.5%;
+    color: #353535;
+}
+
+/* -------------------------------------------------------- */
+
+.howWorksCards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* gap: 40px; */
+}
+
+.howWorksCards .card1,
+.howWorksCards .card2,
+.howWorksCards .card3 {
+    width: 30%;
+    background-color: #EBE9DE;
+    border-radius: 10px;
+    padding: 40px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.howWorksCards .card1 .cardHead,
+.howWorksCards .card2 .cardHead,
+.howWorksCards .card3 .cardHead {
+    background-color: transparent;
+    color: #404040;
+    font-family: "Inter", sans-serif;
+    line-height: 30px;
+    font-weight: 500;
+    letter-spacing: -4%;
+}
+
+.howWorksCards .card1 .cardTitle,
+.howWorksCards .card2 .cardTitle,
+.howWorksCards .card3 .cardTitle {
+    background-color: transparent;
+    text-align: center;
+    margin: 10px 0;
+    font-family: "Inter", sans-serif;
+    font-size: x-large;
+    font-weight: bold;
+    letter-spacing: -1%;
+}
+
+.howWorksCards .card1 img,
+.howWorksCards .card2 img,
+.howWorksCards .card3 img {
+    margin: 10px 0;
+    width: 100%;
+    height: 200px;
+    background-color: transparent;
+}
+
+.howWorksCards .card1 button {
+    all: unset;
+    cursor: pointer;
+    background-color: #389B48;
+    color: white;
+    border: 1px solid black;
+    box-shadow: 3px 3px 0 0 black;
+    border-radius: 3px;
+    padding: 10px 20px;
+    font-weight: 700;
+    letter-spacing: -9%;
+}
+
+.howWorksCards .card2 button {
+    all: unset;
+    cursor: pointer;
+    background-color: #FFBB38;
+    color: black;
+    border: 1px solid black;
+    box-shadow: 3px 3px 0 0 black;
+    border-radius: 3px;
+    padding: 10px 20px;
+    font-weight: 700;
+    letter-spacing: -9%;
+}
+
+.howWorksCards .card3 button {
+    all: unset;
+    cursor: pointer;
+    background-color: #FC7FCA;
+    color: black;
+    border: 1px solid black;
+    box-shadow: 3px 3px 0 0 black;
+    border-radius: 3px;
+    padding: 10px 20px;
+    font-weight: 700;
+    letter-spacing: -9%;
+}
+
+/* ======================================================= */
+/* latest work section */
+
+.latestWorksContainer {
+    /* temp */
+    /* height: 100vh; */
+    /* padding: 0 50px; */
+    padding: 0 150px;
+    margin: 60px 0;
+}
+
+.latestWorksInfo {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0 50px 0;
+}
+
+.latestWorksInfo button {
+    all: unset;
+    cursor: pointer;
+    padding: 7px 15px;
+    margin: 10px 0;
+    background-color: #458DC9;
+    color: white;
+    border-radius: 50px;
+    font-family: "Inter", sans-serif;
+    font-size: small;
+    font-weight: 600;
+}
+
+.latestWorksInfo .findLatestWorks {
+    font-family: "Inter", sans-serif;
+    font-size: xx-large;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.latestWorksInfo .latestWorksDetails p {
+    font-family: "Inter", sans-serif;
+    font-size: medium;
+    font-weight: 500;
+    margin: 10px 0;
+    text-align: center;
+    line-height: 25px;
+    letter-spacing: -0.5%;
+    color: #353535;
+}
+
+/* -------------------------------------------------------- */
+
+.latestWorksCards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+}
+
+.latestWorksCards .card1,
+.latestWorksCards .card2 {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    width: 100%;
+}
+
+.latestWorksCards .card1 img,
+.latestWorksCards .card2 img {
+    height: auto;
+    width: 100%;
+}
+
+.latestWorksCards .card1 .cardTag,
+.latestWorksCards .card2 .cardTag {
+    width: fit-content;
+    margin: 30px 20px;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-family: "Inter", sans-serif;
+    font-size: small;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+.latestWorksCards .card1 .cardHead,
+.latestWorksCards .card2 .cardHead {
+    width: fit-content;
+    margin: 0 20px;
+    font-family: "Inter", sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: -2%;
+}
+
+.latestWorksCards .card1 .cardText,
+.latestWorksCards .card2 .cardText {
+    width: fit-content;
+    margin: 20px;
+    font-family: "Inter", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+.latestWorksCards .card1 button,
+.latestWorksCards .card2 button {
+    all: unset;
+    cursor: pointer;
+    width: fit-content;
+    padding: 2px 0;
+    margin: 5px 20px;
+    border-bottom: 1px solid black;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+.latestWorksCards .viewAllBtn {
+    all: unset;
+    cursor: pointer;
+    position: absolute;
+    top: 100%;
+    left: 100%;
+    transform: translate(-100%, -100%);
+    padding: 20px 30px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: #FFBB38;
+    color: black;
+    box-shadow: 3px 3px 0 0 black;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 16px;
+    letter-spacing: -9%;
+    white-space: nowrap;
+}
+
+/* ========================================================= */
+/* plans and pricing */
+
+.PPContainer {
+    /* temp */
+    /* height: 100vh; */
+    margin: 60px 0;
+    padding: 0 150px;
+
+}
+
+.PPInfo {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0 50px 0;
+}
+
+.PPInfo .plansAndPricing {
+    font-family: "Inter", sans-serif;
+    font-size: xx-large;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.PPInfo .PPDetails p {
+    font-family: "Inter", sans-serif;
+    font-size: medium;
+    font-weight: 500;
+    margin: 10px 0;
+    text-align: center;
+    line-height: 25px;
+    letter-spacing: -0.5%;
+    color: #353535;
+}
+
+/* --------------------------------------------------------- */
+
+.PPCards {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    /* gap: 40px; */
+}
+
+
+.PPCards .card1,
+.PPCards .card2,
+.PPCards .card3 {
+    /* width: 30%; */
+    background-color: #EBE9DE;
+    border-radius: 10px;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.PPCards .card1 .cardTag,
+.PPCards .card2 .cardTag,
+.PPCards .card3 .cardTag {
+    background-color: transparent;
+    color: black;
+    font-family: "Inter", sans-serif;
+    line-height: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -2%;
+}
+
+.PPCards .card1 .cardHead,
+.PPCards .card2 .cardHead,
+.PPCards .card3 .cardHead {
+    background-color: transparent;
+    color: black;
+    font-family: "Inter", sans-serif;
+    line-height: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -2%;
+    margin: 40px 0 20px 0;
+}
+
+.PPCards .card1 .cardHead span,
+.PPCards .card2 .cardHead span,
+.PPCards .card3 .cardHead span {
+    background-color: transparent;
+    color: black;
+    font-family: "Inter", sans-serif;
+    line-height: 20px;
+    font-size: 50px;
+    font-weight: 700;
+    letter-spacing: -2%;
+}
+
+.PPCards .card1 .cardText,
+.PPCards .card2 .cardText,
+.PPCards .card3 .cardText {
+    background-color: transparent;
+    width: fit-content;
+    white-space: nowrap;
+    color: #525252;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    text-align: center;
+}
+
+.PPCards .line {
+    margin: 20px 0;
+    width: 100%;
+}
+
+.PPCards .card1 .PPCardsPara,
+.PPCards .card2 .PPCardsPara,
+.PPCards .card3 .PPCardsPara {
+    background-color: transparent;
+}
+
+.PPCards .card1 .PPCardsPara p,
+.PPCards .card2 .PPCardsPara p,
+.PPCards .card3 .PPCardsPara p {
+    background-color: transparent;
+    color: #5D5C5B;
+    margin: 10px 0;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: -2%;
+    white-space: nowrap;
+}
+
+.PPCards .card1 button {
+    all: unset;
+    cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: #FFBB38;
+    color: #161615;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 10px 20px;
+    font-weight: 700;
+    letter-spacing: -3%;
+    margin: 20px 0 0 0;
+    white-space: wrap;
+}
+
+.PPCards .card2 button {
+    all: unset;
+    cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: #FC7F3A;
+    color: #161615;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 10px 20px;
+    font-weight: 700;
+    letter-spacing: -3%;
+    margin: 20px 0 0 0;
+}
+
+.PPCards .card3 button {
+    all: unset;
+    cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: #389B48;
+    color: #161615;
+    border-radius: 5px;
+    font-size: 16px;
+    padding: 10px 20px;
+    font-weight: 700;
+    letter-spacing: -3%;
+    margin: 20px 0 0 0;
+}
+
+
+.PPCards .card1:hover,
+.PPCards .card2:hover,
+.PPCards .card3:hover {
+    transform: scale(1.1);
+    z-index: 10;
+}
+
+.PPCards .card1:hover button,
+.PPCards .card2:hover button,
+.PPCards .card3:hover button {
+    border: 1px solid black;
+    box-shadow: 3px 3px 0 0 white;
+}
+
+.PPCards .card1:hover,
+.PPCards .card1:hover .cardText,
+.PPCards .card1:hover .cardTag,
+.PPCards .card1:hover .cardHead,
+.PPCards .card1:hover .cardHead span,
+.PPCards .card1:hover .PPCardsPara p,
+.PPCards .card2:hover,
+.PPCards .card2:hover .cardText,
+.PPCards .card2:hover .cardTag,
+.PPCards .card2:hover .cardHead,
+.PPCards .card2:hover .cardHead span,
+.PPCards .card2:hover .PPCardsPara p,
+.PPCards .card3:hover,
+.PPCards .card3:hover .cardText,
+.PPCards .card3:hover .cardTag,
+.PPCards .card3:hover .cardHead,
+.PPCards .card3:hover .cardHead span,
+.PPCards .card3:hover .PPCardsPara p {
+    background-color: black;
+    color: #ffffff;
+}
+
+/* =========================================================== */
+/* user profile section */
+
+.userContainer {
+    height: 600px;
+    /* position: absolute; */
+    /* z-index: 10; */
+    /* left: 0; */
+    /* width: 100vw; */
+    margin: 100px 0 50px 0;
+    padding: 100px;
+    background-color: #64E379;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.userContainer .userPicDiv {
+    width: 30%;
+    background-color: transparent;
+    border-radius: 48% 48% 0 0;
+    position: relative;
+}
+
+.userContainer .userPicDiv .userPic {
+    background-color: transparent;
+    height: 100%;
+    width: 100%;
+}
+
+.userContainer .userPicDiv .userTag {
+    position: absolute;
+    background-color: transparent;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.userContainer .infoParas {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 40px;
+}
+
+.userContainer .infoParas .mainInfoPara {
+    background-color: transparent;
+    width: 100%;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+.userContainer .infoParas .subInfoPara {
+    background-color: transparent;
+    width: 100%;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 0%;
+}
+
+/* ======================================================= */
+/* stay updated section */
+
+
+.stayUpdatedContainer {
+    /* temp */
+    /* height: 100vh; */
+    padding: 0 150px;
+    margin: 60px 0;
+}
+
+.stayUpdatedInfo {
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding: 50px 0 50px 0;
+}
+
+.stayUpdatedInfo button {
+    all: unset;
+    cursor: pointer;
+    padding: 7px 15px;
+    margin: 10px 0;
+    background-color: #FC6868;
+    color: white;
+    border-radius: 50px;
+    font-family: "Inter", sans-serif;
+    font-size: small;
+    font-weight: 600;
+}
+
+.stayUpdatedInfo .stayUpdated {
+    font-family: "Inter", sans-serif;
+    font-size: xx-large;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+
+/* -------------------------------------------------------- */
+
+.stayUpdatedCards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+}
+
+.stayUpdatedCards .card1,
+.stayUpdatedCards .card2 {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    width: 100%;
+}
+
+.stayUpdatedCards .card1 img,
+.stayUpdatedCards .card2 img {
+    height: auto;
+    width: 100%;
+}
+
+.stayUpdatedCards .card1 .cardTag,
+.stayUpdatedCards .card2 .cardTag {
+    width: fit-content;
+    margin: 30px 20px;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-family: "Inter", sans-serif;
+    font-size: small;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+.stayUpdatedCards .card1 .cardHead,
+.stayUpdatedCards .card2 .cardHead {
+    width: fit-content;
+    margin: 0 20px;
+    font-family: "Inter", sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: -2%;
+}
+
+.stayUpdatedCards .card1 .cardText,
+.stayUpdatedCards .card2 .cardText {
+    width: fit-content;
+    margin: 20px;
+    font-family: "Inter", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+.stayUpdatedCards .card1 button,
+.stayUpdatedCards .card2 button {
+    all: unset;
+    cursor: pointer;
+    width: fit-content;
+    padding: 2px 0;
+    margin: 5px 20px;
+    border-bottom: 1px solid black;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+/* =========================================================== */
+/* news and updates */
+
+.newsAndUpdatesContainer {
+    height: auto;
+    margin: 100px 0 0 0;
+    padding: 50px 150px;
+    background-color: #FFC80A;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.newsAndUpdatesContainer .headerDiv {
+    background-color: transparent;
+    padding: 10px;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -2%;
+}
+
+.newsAndUpdatesContainer .bodyDiv {
+    background-color: transparent;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+}
+
+.newsAndUpdatesContainer .bodyDiv .leftNewsBody {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+}
+
+.bodyDiv .leftNewsBody input,
+.bodyDiv .leftNewsBody button {
+    all: unset;
+    background-color: transparent;
+    color: black;
+    width: 100%;
+    padding: 15px 0;
+    margin: 0 10px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 16px;
+    letter-spacing: 0%;
+    border-bottom: 1px solid black;
+}
+
+.bodyDiv .leftNewsBody input::placeholder {
+    color: black;
+}
+
+.bodyDiv .leftNewsBody button {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    cursor: pointer;
+    align-items: center;
+}
+
+.bodyDiv .leftNewsBody button span {
+    background-color: transparent;
+}
+
+.bodyDiv .leftNewsBody button .arrow {
+    font-size: 20px;
+    /* line-height: 1; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    /* padding-bottom: 5px; */
+}
+
+/* --------------------------------------------------------- */
+
+.bodyDiv .rightNewsBody {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bodyDiv .rightNewsBody .rightNewsContent {
+    background-color: transparent;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 26px;
+    letter-spacing: -2%;
+    white-space: nowrap;
+}
+
+.bodyDiv .rightNewsBody .bookACallBtn {
+    all: unset;
+    cursor: pointer;
+    width: fit-content;
+    padding: 5px 10px;
+    border: 1px solid black;
+    border-radius: 50px;
+    font-family: "Inter", sans-serif;
+    font-size: small;
+    font-weight: 400;
+    letter-spacing: -2%;
+}
+
+/* ========================================================== */
+/* thank you section */
+
+.plusImg {
+    margin-left: 10px;
+    height: 40px;
+    width: 40px;
+    background: transparent
+}
+
+.minusImg {
+    margin-left: 10px;
+    height: 5px;
+    width: 40px;
+    background: transparent
+}
+
+/* ========================================================== */
+/* footer section */
+
+.mainFooterContainer {
+    height: auto;
+    padding: 0 150px;
+    background-color: #EBE9DE;
+    display: flex;
+    flex-direction: column;
+}
+
+.mainFooterContainer .footerHead {
+    background-color: transparent;
+    margin: 100px 0 20px 0;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    font-size: 38px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.mainFooterContainer .footerDeviderLine {
+    margin: 10px 0;
+    background-color: #8F8F8F;
+    height: 1.5px;
+}
+
+.mainFooterContainer .footerContent {
+    margin: 30px 0;
+    background-color: transparent;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+}
+
+.mainFooterContainer .footerContent div {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.mainFooterContainer .footerContent div p {
+    background-color: transparent;
+    color: #5D5C5B;
+    margin: 15px 0;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 25px;
+    letter-spacing: -2%;
+}
+
+.mainFooterContainer .footerContent div a {
+    all: unset;
+    cursor: pointer;
+    background-color: transparent;
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 34px;
+    letter-spacing: -2%;
+}
+
+.mainFooterContainer .footerContent div a:hover {
+    text-decoration: underline;
+}
+
+.mainFooterContainer .footerPolicySection {
+    background-color: transparent;
+    margin: 30px 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.mainFooterContainer .footerPolicySection div,
+.mainFooterContainer .footerPolicySection span {
+    background-color: transparent;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.mainFooterContainer .footerPolicySection .policyText {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}

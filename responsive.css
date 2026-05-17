@@ -1,0 +1,862 @@
+@media (max-width: 1024px) and (min-width: 769px) {
+
+    /* hero section */
+    .heroContainer {
+        padding: 20px 50px;
+
+        & .heroMainLeft .leftDiv2 {
+            font-size: 50px;
+            white-space: normal;
+        }
+    }
+
+    /* how hirex work section */
+    .howWorkContainer {
+        padding: 20px 50px;
+        margin: 30px 0;
+
+        & .howWorksCards .card1 img,
+        .howWorksCards .card2 img,
+        .howWorksCards .card3 img {
+            width: 100%;
+            height: 200px;
+            max-width: 220px;
+        }
+    }
+
+    /* latest work section */
+    .latestWorksContainer {
+        padding: 20px 50px;
+        margin: 30px 0;
+
+        & .latestWorksCards {
+            justify-content: space-evenly;
+
+            & .card1,
+            .card2 {
+                height: auto;
+                width: 40%;
+            }
+
+            & .viewAllBtn {
+                left: 90%;
+                padding: 10px 20px;
+            }
+        }
+    }
+
+    /* plans and pricing */
+    .PPContainer {
+        padding: 20px 50px;
+        margin: 30px 0;
+
+        & .PPCards .card1,
+        .PPCards .card2,
+        .PPCards .card3 {
+            width: 30%;
+            margin-bottom: 0;
+
+            & .cardHead span {
+                font-size: 30px;
+
+            }
+
+            & .cardText {
+                white-space: wrap;
+            }
+
+            & p {
+                white-space: wrap;
+            }
+        }
+    }
+
+    /* user profile section */
+    .userContainer {
+        height: 500px;
+
+        & .infoParas {
+            width: 60%;
+        }
+    }
+
+    /* stay updated section */
+    .stayUpdatedContainer {
+        padding: 20px 50px;
+        margin: 30px 0;
+    }
+
+    /* news and updates */
+    .newsAndUpdatesContainer {
+        padding: 50px;
+
+        & .bodyDiv .rightNewsBody .rightNewsContent {
+            white-space: wrap;
+        }
+    }
+
+    /* footer section */
+    .mainFooterContainer {
+        padding: 0 50px;
+    }
+}
+
+@media (max-width: 768px) and (min-width:480px) {
+
+    /* hero section */
+    .heroContainer {
+        padding: 20px 40px;
+
+        .navBar {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .heroMain {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+
+            .heroMainLeft {
+                width: 100%;
+                padding: 40px 0;
+                align-items: center;
+
+                .leftDiv2 {
+                    font-size: 40px;
+                    white-space: normal;
+                }
+
+                .leftDiv3 {
+                    white-space: normal;
+                }
+
+                .leftDiv4 {
+                    justify-content: center;
+                }
+            }
+
+            .heroMainRight {
+                height: 600px;
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                .rightDiv1,
+                .rightDiv2,
+                .rightDiv3 {
+                    position: relative;
+                    top: 0;
+                    left: 0;
+                    transform: none;
+                    margin-bottom: -40px;
+                }
+
+                .rightDiv2 {
+                    border-radius: 50%;
+                }
+
+                .rightDiv4 {
+                    display: none;
+                }
+            }
+        }
+    }
+
+    /* scrollable ad */
+    .movingWrapper .infiniteAD {
+        height: 50px;
+        gap: 10px;
+
+        .adText {
+            font-size: 16px;
+        }
+
+        .admanImg {
+            height: 40px;
+            width: 40px;
+        }
+    }
+
+    /* how hirex work section */
+    .howWorkContainer {
+        margin: 40px 0;
+        padding: 0 40px;
+
+        .howWorkInfo .howHirexWork {
+            font-size: 28px;
+        }
+
+        .howWorksCards {
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+
+            .card1,
+            .card2,
+            .card3 {
+                width: 100%;
+                max-width: 450px;
+
+                img {
+                    width: 150px;
+                    height: 100px;
+                }
+            }
+        }
+    }
+
+    /* latest work section */
+    .latestWorksContainer {
+        margin: 40px 0;
+        padding: 0 40px;
+
+        .latestWorksInfo .findLatestWorks {
+            font-size: 28px;
+        }
+
+        .latestWorksCards {
+            flex-direction: column;
+            /* align-items: center; */
+            width: 100%;
+            gap: 30px;
+
+            .card1,
+            .card2 {
+                width: 100%;
+                flex-direction: row;
+
+                img {
+                    width: 50%;
+                    height: 100%;
+                }
+
+                .cardTag {
+                    margin: 0 20px 20px 20px;
+                }
+            }
+
+            .viewAllBtn {
+                position: relative;
+                padding: 10px 20px;
+                left: 0;
+                transform: none;
+            }
+        }
+    }
+
+    /* plans and pricing */
+    .PPContainer {
+        margin: 40px 0;
+        padding: 0 40px;
+
+        .PPInfo .plansAndPricing {
+            font-size: 38px;
+        }
+
+        .PPCards {
+            flex-direction: column;
+            gap: 20px;
+
+            .card1,
+            .card2,
+            .card3 {
+                margin: 0;
+                padding: 20px;
+
+                .cardHead {
+                    margin: 20px 0;
+
+                    span {
+                        font-size: 30px;
+                    }
+                }
+
+                .line {
+                    margin: 10px 0;
+                }
+
+                .PPCardsPara p {
+                    margin: 5px 0;
+                }
+            }
+        }
+    }
+
+    /* user profile section */
+    .userContainer {
+        height: 400px;
+        margin: 40px 0;
+        padding: 100px 50px;
+
+        .userPicDiv .userTag {
+            height: 40px;
+            width: 130px;
+        }
+
+        .infoParas {
+            width: 50%;
+            padding: 0;
+
+            .mainInfoPara {
+                font-size: 17px;
+            }
+
+            .subInfoPara {
+                font-size: 15px;
+            }
+        }
+    }
+
+    /* stay updated section */
+    .stayUpdatedContainer {
+        margin: 40px 0;
+        padding: 0 40px;
+    }
+
+    /* news and updates */
+    .newsAndUpdatesContainer {
+        margin: 40px 0 0 0;
+        padding: 40px;
+
+        .headerDiv {
+            font-size: 34px;
+        }
+
+        .bodyDiv {
+            grid-template-columns: 1fr;
+            gap: 30px;
+
+            .leftNewsBody {
+                width: 90%;
+            }
+
+            .rightNewsBody {
+                margin: 0 10px;
+
+                .rightNewsContent {
+                    white-space: wrap;
+                }
+            }
+        }
+    }
+
+    /* thank you section */
+    .plusImg {
+        height: 20px;
+        width: 20px;
+    }
+
+    .minusImg {
+        height: 3px;
+        width: 20px;
+    }
+
+    /* footer section */
+    .mainFooterContainer {
+        /* margin: 40px 0; */
+        padding: 40px;
+
+        .footerHead {
+            margin: 20px 0;
+        }
+
+        .footerContent {
+            margin: 10px 0;
+
+            div {
+                p {
+                    margin: 10px 0;
+                    font-size: 13px;
+                }
+
+                a {
+                    font-size: 17px;
+                    line-height: 20px;
+                }
+            }
+        }
+
+        .footerPolicySection {
+            margin: 30px 0 0 0;
+
+            div,
+            span {
+                font-size: 12px;
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+
+    /* hero section */
+    .heroContainer {
+        padding: 20px;
+
+        .navBar {
+            flex-direction: column;
+            gap: 10px;
+            position: relative;
+
+            .heading {
+                font-size: x-large;
+            }
+
+            .menuBar {
+                flex-direction: column;
+
+                .menus {
+                    width: 100%;
+                    justify-content: space-between;
+
+                    div {
+                        padding: 5px 0;
+                    }
+                }
+
+                .hiringBtn {
+                    position: absolute;
+                    top: 0;
+                    left: 100%;
+                    transform: translate(-100%, 5%);
+                    white-space: nowrap;
+                }
+            }
+        }
+
+        .heroMain {
+            flex-direction: column;
+            margin: 0;
+
+            .heroMainLeft {
+                width: 100%;
+                padding: 30px 0;
+                align-items: center;
+                text-align: center;
+
+                .leftDiv2,
+                .leftDiv3 {
+                    white-space: normal;
+
+                    br {
+                        display: none;
+                    }
+                }
+
+                .leftDiv2 {
+                    font-size: 38px;
+                    line-height: 1.2;
+                }
+
+                .leftDiv3 {
+                    font-size: 14px;
+                }
+
+                .leftDiv4 {
+                    width: 100%;
+                    max-width: 320px;
+                }
+
+                .leftDiv5 .leftDiv5Text {
+                    white-space: normal;
+                    width: 80%;
+                }
+            }
+
+            .heroMainRight {
+                width: 100%;
+                height: 500px;
+                padding: 0;
+
+                .rightDiv1 {
+                    height: 160px;
+                    width: 160px;
+                    top: 20%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+
+                    div {
+                        font-size: x-large;
+                    }
+
+                    img {
+                        height: 40px;
+                        width: 40px;
+                    }
+                }
+
+                .rightDiv2 {
+                    height: 160px;
+                    width: 160px;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+
+                    div {
+                        font-size: x-large;
+                        margin: 0 15px 10px 0;
+                    }
+
+                    img {
+                        height: 40px;
+                        width: 40px;
+                        margin: 0 0 0 10px;
+                    }
+                }
+
+                .rightDiv3 {
+                    height: 150px;
+                    width: 150px;
+                    top: 80%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+
+                    div {
+                        font-size: x-large;
+                        margin: 0 0 0 10px;
+                    }
+
+                    img {
+                        height: 40px;
+                        width: 40px;
+                        margin: 0 15px 0 0;
+                    }
+                }
+
+                .rightDiv4 {
+                    height: 70px;
+                    width: 70px;
+                    top: 80%;
+                    left: 90%;
+                }
+            }
+        }
+    }
+
+    /* scrollable ad */
+    .movingWrapper .infiniteAD {
+        height: 50px;
+        gap: 10px;
+
+        .adText {
+            font-size: 15px;
+        }
+
+        .admanImg {
+            height: 30px;
+            width: 30px;
+        }
+    }
+
+    /* how hirex work section */
+    .howWorkContainer {
+        margin: 20px 0;
+        padding: 20px;
+
+        .howWorkInfo {
+            padding: 30px 0;
+
+            .howHirexWork {
+                font-size: 24px;
+            }
+        }
+
+        .howWorksCards {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+
+            .card1,
+            .card2,
+            .card3 {
+                width: 100%;
+                padding: 20px;
+
+                .cardTitle {
+                    font-size: large;
+                }
+
+                img {
+                    width: 150px;
+                    height: 100px;
+                }
+
+                button {
+                    padding: 5px 10px;
+                    font-size: 15px;
+                    font-weight: 500;
+                }
+            }
+        }
+    }
+
+    /* latest work section */
+    .latestWorksContainer {
+        margin: 20px 0;
+        padding: 0 20px;
+
+        .latestWorksInfo {
+            padding: 30px 0;
+
+            .findLatestWorks {
+                font-size: 24px;
+            }
+        }
+
+        .latestWorksCards {
+            flex-direction: column;
+            width: 100%;
+            gap: 20px;
+
+            .card1,
+            .card2 {
+                width: 100%;
+                flex-direction: column;
+
+                img {
+                    width: 100%;
+                    height: 170px;
+                }
+
+                .cardTag {
+                    margin: 20px;
+                }
+
+                .cardHead {
+                    font-size: 20px;
+                }
+
+                .cardText {
+                    margin: 10px 20px;
+                    font-size: 15px;
+                }
+
+                button {
+                    font-size: 13px;
+                }
+            }
+
+            .viewAllBtn {
+                /* position: relative; */
+                padding: 5px 10px;
+                font-size: 15px;
+                font-weight: 500;
+                letter-spacing: 0%;
+            }
+        }
+    }
+
+    /* plans and pricing */
+    .PPContainer {
+        margin: 20px 0;
+        padding: 20px;
+
+        .PPInfo {
+            padding: 30px 0;
+
+            .plansAndPricing {
+                font-size: 26px;
+            }
+        }
+
+        .PPCards {
+            flex-direction: column;
+            gap: 20px;
+
+            .card1,
+            .card2,
+            .card3 {
+                margin: 0;
+                padding: 20px;
+
+                .cardHead {
+                    margin: 20px 0;
+
+                    span {
+                        font-size: 30px;
+                    }
+                }
+
+                .cardText {
+                    white-space: normal;
+                    font-size: 17px;
+                }
+
+                .line {
+                    margin: 10px 0;
+                }
+
+                .PPCardsPara p {
+                    margin: 5px 0;
+                    font-size: 15px;
+                    white-space: normal;
+                }
+            }
+        }
+    }
+
+    /* user profile section */
+    .userContainer {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        margin: 40px 0;
+        padding: 50px;
+
+        .userPicDiv {
+            width: 100%;
+
+            .userTag {
+                height: 40px;
+                width: 150px;
+            }
+        }
+
+        .infoParas {
+            width: 100%;
+            padding: 0;
+            margin-top: 40px;
+
+            .mainInfoPara {
+                font-size: 15px;
+                    line-height: 20px;
+            }
+
+            .subInfoPara {
+                font-size: 13px;
+                    line-height: 20px;
+            }
+        }
+    }
+
+    /* stay updated section */
+    .stayUpdatedContainer {
+        margin: 20px 0;
+        padding: 0 20px;
+
+         .stayUpdatedInfo {
+            padding: 30px 0;
+
+            .stayUpdated {
+                font-size: 24px;
+            }
+        }
+
+        .stayUpdatedCards {
+            flex-direction: column;
+            width: 100%;
+            gap: 20px;
+
+            .card1,
+            .card2 {
+                width: 100%;
+                flex-direction: column;
+
+                img {
+                    width: 100%;
+                    height: 170px;
+                }
+
+                .cardTag {
+                    margin: 20px;
+                }
+
+                .cardHead {
+                    font-size: 20px;
+                }
+
+                .cardText {
+                    margin: 10px 20px;
+                    font-size: 15px;
+                }
+
+                button {
+                    font-size: 13px;
+                }
+            }
+        }
+    }
+
+    /* news and updates */
+    .newsAndUpdatesContainer {
+        margin: 40px 0 0 0;
+        padding: 20px;
+
+        .headerDiv {
+            font-size: 30px;
+        }
+
+        .bodyDiv {
+            grid-template-columns: 1fr;
+            gap: 30px;
+
+            .leftNewsBody {
+                width: 90%;
+
+                input::placeholder, button {
+                    font-size: 14px;
+                }
+            }
+
+            .rightNewsBody {
+                margin: 0 10px;
+
+                .rightNewsContent {
+                    white-space: wrap;
+                    font-size: 15px;
+                    line-height: 24px;
+                }
+            }
+        }
+    }
+
+    /* thank you section */
+    .plusImg {
+        height: 20px;
+        width: 20px;
+    }
+
+    .minusImg {
+        height: 3px;
+        width: 20px;
+    }
+
+    /* footer section */
+    .mainFooterContainer {
+        padding: 20px;
+
+        .footerHead {
+            margin: 20px 0;
+            font-size: 30px;
+        }
+
+        .footerContent {
+            margin: 10px 0;
+            grid-template-columns: 1fr 1fr;
+
+            div {
+                p {
+                    margin: 10px 0;
+                    font-size: 13px;
+                }
+
+                a {
+                    font-size: 15px;
+                    line-height: 20px;
+                }
+            }
+        }
+
+        .footerPolicySection {
+            margin: 30px 0 0 0;
+
+            div,
+            span {
+                font-size: 10px;
+            }
+        }
+    }
+}
